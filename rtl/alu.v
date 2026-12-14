@@ -1,5 +1,5 @@
 module alu #(
-    parameter WIDTH = 8
+    parameter WIDTH = 16
 ) (
     input  wire [WIDTH-1:0] a,
     input  wire [WIDTH-1:0] b,

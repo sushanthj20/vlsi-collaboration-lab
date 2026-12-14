@@ -1,0 +1,13 @@
+*.vcd
+*.vvp
+*.lxt2
+*.fst
+*.log
+xsim.dir/
+*.pb
+*.jou
+*.wdb
+*.rpt
+*.tmp
+*~
+.DS_Store
